@@ -2,6 +2,9 @@
 
 An interactive Power BI dashboard that analyses customer churn for a telecom subscriber base. Every page is built from DAX measures that generate HTML, CSS and SVG, which gives full control over the Vodafone branding, animations and light/dark theme.
 
+## Video Demo
+https://github.com/user-attachments/assets/6094e327-6c1d-446c-96ba-ce1b81a5045e
+
 ## Highlights
 - Video intro page with an "Enter dashboard" button
 - Landing page with KPIs, navigation tiles and the biggest churn risks
